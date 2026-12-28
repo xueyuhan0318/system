@@ -1,0 +1,155 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Nano-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-84,-72" rotation="0" hflip="1" vflip="1" label="主控制板" idLabPos="14.7251,-16.3187" labelrot="0" valLabPos="-16,20" valLabRot="0">
+<mainCompProps MainCompId="m328 TQFP-269" Frequency="16 MHz" Program="elevator/build/arduino.avr.nano/elevator.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Hd44780" CircId="Hd44780-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-376,180" rotation="0" hflip="1" vflip="1" label="電梯狀態顯示螢幕" idLabPos="73.6813,-84.761" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="20" />
+
+<item itemtype="Push" CircId="Push-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-264,-40" rotation="0" hflip="1" vflip="1" label="乘客離開" idLabPos="-2.67331,-24.8884" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-4" mainComp="false" Show_id="true" Show_Val="false" Pos="-188,-40" rotation="0" hflip="1" vflip="1" label="乘客進入" idLabPos="-0.896414,-25.7769" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Led" CircId="Led-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-256,24" rotation="0" hflip="1" vflip="1" label="關 門(red)" idLabPos="-37.1673,-23.0797" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-6" mainComp="false" Show_id="true" Show_Val="false" Pos="-232,64" rotation="0" hflip="1" vflip="1" label="開 門(green)" idLabPos="-50.9721,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="AudioOut" CircId="AudioOut-7" mainComp="false" Show_id="true" Show_Val="false" Pos="-124,-68" rotation="0" hflip="1" vflip="1" label="提示 / 警報音" idLabPos="-28.2829,-39.6813" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Resistor" CircId="Resistor-8" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-188,24" rotation="0" hflip="1" vflip="1" label="Resistor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-9.65482,3.23904" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-9" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-172,64" rotation="0" hflip="1" vflip="1" label="Resistor-9" idLabPos="-16,-24" labelrot="0" valLabPos="-9.55777,3.23904" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Servo" CircId="Servo-10" mainComp="false" Show_id="true" Show_Val="false" Pos="92,-60" rotation="0" hflip="1" vflip="1" label="電梯門" idLabPos="-24.2829,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-11" mainComp="false" Show_id="true" Show_Val="false" Pos="164,64" rotation="0" hflip="1" vflip="1" label="電梯內目前人數" idLabPos="-3.98805,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="SR04" CircId="SR04-12" mainComp="false" Show_id="false" Show_Val="false" Pos="268,-52" rotation="0" hflip="1" vflip="1" label="SR04-12" idLabPos="-16,-48" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-13" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="132,-136" rotation="0" hflip="1" vflip="1" label="障礙物距離" idLabPos="-60.1753,-27.1155" labelrot="0" valLabPos="15,-19.2115" valLabRot="0" Resistance="1 kΩ" Value_Ohm="350 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Subcircuit" CircId="74HC4511-14" mainComp="false" Show_id="true" Show_Val="false" Pos="48,32" rotation="0" hflip="1" vflip="1" label="人數解碼器" idLabPos="7.36255,-18.1594" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Ground" CircId="Ground-16" mainComp="false" Show_id="false" Show_Val="false" Pos="120,136" rotation="0" hflip="1" vflip="1" label="Ground-16" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,-68" rotation="0" hflip="1" vflip="1" label="Ground-21" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-22" mainComp="false" Show_id="false" Show_Val="false" Pos="224,-108" rotation="0" hflip="1" vflip="1" label="Ground-22" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-228,-88" rotation="0" hflip="1" vflip="1" label="Ground-25" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-228,-124" rotation="0" hflip="1" vflip="1" label="Ground-27" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,252" rotation="0" hflip="1" vflip="1" label="Ground-28" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-332,64" rotation="0" hflip="1" vflip="1" label="Ground-29" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-15" mainComp="false" Pos="-24,-32" />
+
+<item itemtype="Node" CircId="Node-17" mainComp="false" Pos="120,120" />
+
+<item itemtype="Node" CircId="Node-19" mainComp="false" Pos="-16,-32" />
+
+<item itemtype="Node" CircId="Node-23" mainComp="false" Pos="-12,-32" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" Pos="-228,-104" />
+
+<item itemtype="Node" CircId="Node-30" mainComp="false" Pos="-332,48" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="74HC4511-14-A" endpinid="Seven Segment-11-pin_a" pointList="88,40,140,40" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="74HC4511-14-B" endpinid="Seven Segment-11-pin_b" pointList="88,48,140,48" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="74HC4511-14-C" endpinid="Seven Segment-11-pin_c" pointList="88,56,140,56" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="74HC4511-14-D" endpinid="Seven Segment-11-pin_d" pointList="88,64,140,64" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="74HC4511-14-E" endpinid="Seven Segment-11-pin_e" pointList="88,72,140,72" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="74HC4511-14-F" endpinid="Seven Segment-11-pin_f" pointList="88,80,140,80" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="74HC4511-14-G" endpinid="Seven Segment-11-pin_g" pointList="88,88,140,88" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Nano-1-A2" endpinid="74HC4511-14-D0" pointList="-28,16,40,16,40,40" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Nano-1-A3" endpinid="74HC4511-14-D1" pointList="-28,8,32,8,32,48,40,48" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Nano-1-A4" endpinid="74HC4511-14-D2" pointList="-28,0,24,0,24,56,40,56" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Nano-1-A5" endpinid="74HC4511-14-D3" pointList="-28,-8,16,-8,16,64,40,64" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Nano-1-5V0" endpinid="Node-15-0" pointList="-28,-32,-24,-32" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Node-15-2" endpinid="74HC4511-14-!LT" pointList="-24,-32,8,-32,8,72,40,72" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="74HC4511-14-!LE" endpinid="Node-17-1" pointList="40,88,40,120,120,120" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Seven Segment-11-pin_commona" endpinid="Node-17-0" pointList="172,96,172,120,120,120" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-17-2" endpinid="Ground-16-Gnd" pointList="120,120,120,120" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Servo-10-in0" endpinid="Node-19-1" pointList="44,-76,20,-76,20,-32,-16,-32" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Node-15-1" endpinid="Node-19-0" pointList="-24,-32,-16,-32" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Ground-21-Gnd" endpinid="Servo-10-in1" pointList="-4,-84,32,-84,32,-60,44,-60" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="Potentiometer-13-PinM" endpinid="SR04-12-inpin" pointList="132,-120,132,-100,180,-100,180,-76" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Potentiometer-13-PinB" endpinid="Ground-22-Gnd" pointList="148,-136,224,-136,224,-124" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Potentiometer-13-PinA" endpinid="Node-23-1" pointList="116,-136,116,-132,32,-132,32,-20,-12,-20,-12,-32" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Node-19-2" endpinid="Node-23-0" pointList="-16,-32,-12,-32" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Node-23-2" endpinid="74HC4511-14-!BL" pointList="-12,-32,0,-32,0,80,40,80" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="SR04-12-trigpin" endpinid="Nano-1-2" pointList="268,-4,268,156,-96,156,-96,-24,-76,-24" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Nano-1-6" endpinid="Servo-10-in2" pointList="-76,8,-88,8,-88,-100,12,-100,12,-44,44,-44" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="SR04-12-outpin" endpinid="Nano-1-3" pointList="276,-4,276,164,-92,164,-92,-16,-76,-16" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Push-4-switch0pinN" endpinid="Nano-1-4" pointList="-172,-40,-104,-40,-104,-8,-76,-8" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="Push-3-switch0pinN" endpinid="Nano-1-5" pointList="-248,-40,-228,-40,-228,0,-76,0" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Node-26-1" endpinid="Push-4-pinP0" pointList="-228,-104,-204,-104,-204,-40" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Push-3-pinP0" endpinid="Node-26-0" pointList="-280,-40,-296,-40,-296,-104,-228,-104" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Node-26-2" endpinid="Ground-25-Gnd" pointList="-228,-104,-228,-104" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="Ground-27-Gnd" endpinid="AudioOut-7-rPin" pointList="-228,-140,-168,-140,-168,-68,-140,-68" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="AudioOut-7-lPin" endpinid="Nano-1-7" pointList="-140,-76,-148,-76,-148,16,-76,16" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Nano-1-8" endpinid="Resistor-8-rPin" pointList="-76,24,-172,24" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Led-5-lPin" endpinid="Resistor-8-lPin" pointList="-272,24,-272,40,-204,40,-204,24" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Nano-1-9" endpinid="Resistor-9-rPin" pointList="-76,32,-156,32,-156,64" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Led-6-lPin" endpinid="Resistor-9-lPin" pointList="-248,64,-256,64,-256,80,-188,80,-188,64" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Nano-1-10" endpinid="Hd44780-2-PinRS" pointList="-76,40,-104,40,-104,196,-360,196,-360,188" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Hd44780-2-PinEn" endpinid="Nano-1-11" pointList="-344,188,-344,212,-108,212,-108,48,-76,48" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Hd44780-2-dataPin4" endpinid="Nano-1-12" pointList="-304,188,-304,220,-88,220,-88,56,-76,56" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Nano-1-A0" endpinid="Hd44780-2-dataPin6" pointList="-28,32,-12,32,-12,244,-288,244,-288,188" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Nano-1-A1" endpinid="Hd44780-2-dataPin7" pointList="-28,24,-16,24,-16,248,-280,248,-280,188" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Hd44780-2-PinRW" endpinid="Ground-28-Gnd" pointList="-352,188,-352,236" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="Led-5-rPin" endpinid="Node-30-1" pointList="-240,24,-240,-8,-332,-8,-332,48" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Led-6-rPin" endpinid="Node-30-0" pointList="-216,64,-216,84,-300,84,-300,48,-332,48" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="Node-30-2" endpinid="Ground-29-Gnd" pointList="-332,48,-332,48" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Nano-1-13" endpinid="Hd44780-2-dataPin5" pointList="-28,56,-4,56,-4,232,-296,232,-296,188" />
+
+</circuit>
